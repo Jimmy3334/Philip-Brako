@@ -1,0 +1,15 @@
+﻿# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Dependencies & build output
+node_modules/
+dist/
+
+# Environment files
+.env
+.env.*
